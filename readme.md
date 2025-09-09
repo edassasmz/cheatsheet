@@ -24,4 +24,6 @@ changes the current directory to the specified path.
 11. tail 
 Display the last few lines of a file.
 12. ln
-	Create links between files.
+	Create links between files
+13. find
+	Search for files and directories.
