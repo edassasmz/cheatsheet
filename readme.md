@@ -19,3 +19,5 @@ changes the current directory to the specified path.
 	Create an empty file or update file timestamps.
 9. cat
 	View the contents of a file.
+10. head
+ Display the first few lines of a file.
