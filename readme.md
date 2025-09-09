@@ -13,3 +13,5 @@ changes the current directory to the specified path.
 	Remove files and directories.
 6. cp 
 	Copy files and directories.
+7. mv
+	Move/rename files and directories.
