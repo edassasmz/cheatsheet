@@ -17,4 +17,5 @@ changes the current directory to the specified path.
 	Move/rename files and directories.
 8. touch
 	Create an empty file or update file timestamps.
-
+9. cat
+	View the contents of a file.
