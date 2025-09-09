@@ -28,4 +28,6 @@ Display the last few lines of a file.
 13. find
 	Search for files and directories.
 14. chmod
-	Change file permissions.
+	Change file permissions
+15. chown
+	Change file ownership..
