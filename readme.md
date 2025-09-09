@@ -9,3 +9,6 @@ changes the current directory to the specified path.
 	Print current working directory.
 4. mkdir
 	Create a new directory.
+5. rm
+	Remove files and directories.
+
