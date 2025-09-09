@@ -1,5 +1,7 @@
 Cheatsheet assignment
 1. cd 
-changes the directory
+	Changes the directory
 cd /path/to/directory
-changes the current directory to the specified path. 
+changes the current directory to the specified path.
+2. ls
+	List files and directories. 
