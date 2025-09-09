@@ -27,3 +27,5 @@ Display the last few lines of a file.
 	Create links between files
 13. find
 	Search for files and directories.
+14. chmod
+	Change file permissions.
