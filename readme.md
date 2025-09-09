@@ -11,4 +11,5 @@ changes the current directory to the specified path.
 	Create a new directory.
 5. rm
 	Remove files and directories.
-
+6. cp 
+	Copy files and directories.
