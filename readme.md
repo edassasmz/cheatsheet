@@ -23,3 +23,5 @@ changes the current directory to the specified path.
  Display the first few lines of a file.
 11. tail 
 Display the last few lines of a file.
+12. ln
+	Create links between files.
