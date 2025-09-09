@@ -7,3 +7,5 @@ changes the current directory to the specified path.
 	List files and directories.
 3. pwd 
 	Print current working directory.
+4. mkdir
+	Create a new directory.
