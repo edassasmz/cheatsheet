@@ -15,3 +15,6 @@ changes the current directory to the specified path.
 	Copy files and directories.
 7. mv
 	Move/rename files and directories.
+8. touch
+	Create an empty file or update file timestamps.
+
