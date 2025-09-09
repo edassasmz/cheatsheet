@@ -4,4 +4,6 @@ Cheatsheet assignment
 cd /path/to/directory
 changes the current directory to the specified path.
 2. ls
-	List files and directories. 
+	List files and directories.
+3. pwd 
+	Print current working directory.
